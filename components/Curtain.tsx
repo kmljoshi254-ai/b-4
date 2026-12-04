@@ -414,6 +414,7 @@ export default function ShowtimeCountdown({
                 </button>
               )}
             </div>
+            
 
             <div className="perforation" aria-hidden="true" />
             <p className="lock-foot">{doorsText}</p>
