@@ -356,16 +356,7 @@ export default function ShowtimeCountdown({
         <div className="grain" />
       </div>
 
-      {false && (
-        <button
-          type="button"
-          className="preview-btn"
-          onClick={triggerUnlock}
-          aria-label="Preview curtain reveal"
-        >
-          <span>✨ Preview</span>
-        </button>
-      )}
+   
 
       <div className="lock" id="scene">
         {/* Realistic Curtain Drapery - Layered directly behind the timer with gentle wind wave */}
