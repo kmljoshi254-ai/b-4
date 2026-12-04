@@ -403,16 +403,7 @@ export default function ShowtimeCountdown({
                 />
               </div>
               <div className="hero-caption mt-1 sm:mt-2">countdown to curtain call</div>
-              {showPreviewButton && (
-                <button
-                  type="button"
-                  className="curtain-preview-cta"
-                  onClick={triggerUnlock}
-                  aria-label="Open curtain preview"
-                >
-                  <span>✨ Open Curtain (Preview)</span>
-                </button>
-              )}
+
             </div>
             
 
