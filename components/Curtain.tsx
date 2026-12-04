@@ -126,7 +126,7 @@ export default function ShowtimeCountdown({
   songVolume = 0.6,
   redirectTo,
   children,
-  showPreviewButton = true,
+  showPreviewButton = false,
 }: ShowtimeCountdownProps) {
   const router = useRouter();
   const effectiveTarget = targetDate ? new Date(targetDate) : DEFAULT_TARGET;
